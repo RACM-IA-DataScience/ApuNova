@@ -10,7 +10,7 @@
 
 **Presupuestos de obra civil · Análisis de precios unitarios · Concursos RLOPSRM (57 anexos) · OpenBIM / Revit 5D · Monte Carlo & Mini-ERP · SAT & CONTPAQi**
 
-`Windows 10 / 11 (x64)` · `Instalador & Portable` · `Licencia Offline Ed25519`
+`Windows 10 / 11 (x64)` · `macOS (Apple Silicon & Intel)` · `Linux (AppImage x64)` · `Licencia Offline Ed25519`
 
 [⬇️ Descargar v2.0.0 (Releases)](https://github.com/RACM-IA-DataScience/ApuNova/releases/latest) · [📘 Manual de Instalación](docs/Manual_01_Instalacion_ApuNova.pdf) · [📄 Contrato EULA](docs/ApuNova_Contrato_de_Licencia_EULA.pdf)
 
@@ -18,7 +18,7 @@
 
 ---
 
-**ApuNova v2.0** reúne en una sola aplicación de escritorio para Windows (con **Tema Claro / Oscuro** y **pestañas cerrables tipo documento**) toda la potencia de ingeniería de costos, cubicación 2D/CAD/BIM 5D/Revit 5D, licitación pública RLOPSRM, inteligencia ERP multi-obra, descarga masiva SAT + nómina/CONTPAQi, asistente **ApuNova AI** y **cotizador de materiales en vivo** en los 32 estados y municipios de México.
+**ApuNova v2.0** reúne en una sola aplicación de escritorio multiplataforma para Windows, macOS y Linux (con **Tema Claro / Oscuro** y **pestañas cerrables tipo documento**) toda la potencia de ingeniería de costos, cubicación 2D/CAD/BIM 5D/Revit 5D, licitación pública RLOPSRM, inteligencia ERP multi-obra, descarga masiva SAT + nómina/CONTPAQi, asistente **ApuNova AI** y **cotizador de materiales en vivo** en los 32 estados y municipios de México.
 
 > **Nota:** Este repositorio es el canal oficial de distribución de **lanzamientos (Releases)**, manuales de usuario y documentos legales de ApuNova. El código fuente es propietario y no se distribuye públicamente.
 
