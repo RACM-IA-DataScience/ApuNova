@@ -1,39 +1,44 @@
 <p align="center">
-  <img src="assets/banner.png" alt="RACM — ApuNova · Suite APU · Ingeniería Civil & Cotizador" width="100%" />
+  <img src="assets/banner.png" alt="ApuNova v2.0 — Ingeniería de Costos, Presupuestos APU, Concursos RLOPSRM, OpenBIM & Revit 5D, ERP & Monte Carlo y Cotizador en Vivo" width="100%" />
 </p>
 
 <div align="center">
 
 # 🏗️ ApuNova v2.0
 
-### Software de Ingeniería de Costos, Cubicación, BIM 5D, ERP y Cotizador en Vivo
+### Software Integral de Ingeniería de Costos, Cubicación, OpenBIM 5D, ERP y Cotizador en Vivo
 
-**Presupuestos de obra civil · Análisis de precios unitarios · Concursos RLOPSRM (57 anexos) · OpenBIM / Revit 5D · Monte Carlo & Mini-ERP · SAT & CONTPAQi**
+**Presupuestos de obra civil · Análisis de precios unitarios · Concursos RLOPSRM (57 anexos) · OpenBIM & Revit 5D · Monte Carlo & Mini-ERP · SAT & CONTPAQi**
 
 `Windows 10 / 11 (x64)` · `macOS (Apple Silicon & Intel)` · `Linux (AppImage x64)` · `Licencia Offline Ed25519`
 
-[⬇️ Descargar v2.0.0 (Releases)](https://github.com/RACM-IA-DataScience/ApuNova/releases/latest) · [📘 Manual de Instalación](docs/Manual_01_Instalacion_ApuNova.pdf) · [📄 Contrato EULA](docs/ApuNova_Contrato_de_Licencia_EULA.pdf)
+[⬇️ Descargar v2.0.0 (Releases)](https://github.com/RACM-IA-DataScience/ApuNova/releases/tag/v2.0.0) · [📘 Manual de Instalación](docs/Manual_01_Instalacion_ApuNova.pdf) · [📗 Manual de Operación](docs/Manual_03_Manual_Integral_Operacion_ApuNova.pdf) · [📄 Contrato EULA](docs/ApuNova_Contrato_de_Licencia_EULA.pdf)
 
 </div>
 
 ---
 
-**ApuNova v2.0** reúne en una sola aplicación de escritorio multiplataforma para Windows, macOS y Linux (con **Tema Claro / Oscuro** y **pestañas cerrables tipo documento**) toda la potencia de ingeniería de costos, cubicación 2D/CAD/BIM 5D/Revit 5D, licitación pública RLOPSRM, inteligencia ERP multi-obra, descarga masiva SAT + nómina/CONTPAQi, asistente **ApuNova AI** y **cotizador de materiales en vivo** en los 32 estados y municipios de México.
+**ApuNova v2.0** reúne en una sola aplicación de escritorio multiplataforma para **Windows, macOS y Linux** (con **Tema Claro / Oscuro** y **pestañas cerrables tipo documento**) toda la potencia de ingeniería de costos, cubicación 2D/CAD/OpenBIM 5D/Revit 5D, licitación pública RLOPSRM, inteligencia ERP multi-obra, descarga masiva SAT + nómina/CONTPAQi, asistente **ApuNova AI** y **cotizador de materiales en vivo** en los 32 estados y municipios de México.
 
 > **Nota:** Este repositorio es el canal oficial de distribución de **lanzamientos (Releases)**, manuales de usuario y documentos legales de ApuNova. El código fuente es propietario y no se distribuye públicamente.
 
 ---
 
-## ⬇️ Descarga e Instalación
+## ⬇️ Descarga Oficial — v2.0.0
 
-Descarga los binarios oficiales desde **[GitHub Releases](https://github.com/RACM-IA-DataScience/ApuNova/releases/latest)**:
+Descarga los instaladores oficiales verificados desde **[GitHub Releases v2.0.0](https://github.com/RACM-IA-DataScience/ApuNova/releases/tag/v2.0.0)**:
 
-- **`ApuNova-Setup-2.0.0.exe`** — Instalador completo para Windows x64 (recomendado).
-- **`ApuNova-Portable-2.0.0.exe`** — Edición ejecutable portable (sin instalación).
-- **`SHA256SUMS`** — Huellas criptográficas para verificar la integridad de los instaladores.
+| Plataforma | Descarga directa | Tipo |
+| :--- | :--- | :--- |
+| **🪟 Windows 10/11 (x64)** | [`ApuNova-Setup-2.0.0.exe`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-Setup-2.0.0.exe) | Instalador oficial (recomendado) |
+| **🪟 Windows 10/11 (x64)** | [`ApuNova-Portable-2.0.0.exe`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-Portable-2.0.0.exe) | Edición portable (sin instalación) |
+| **🍎 macOS Apple Silicon (M1–M4)** | [`ApuNova-2.0.0-arm64.dmg`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-2.0.0-arm64.dmg) · [`.zip`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-2.0.0-arm64-mac.zip) | Instalador DMG / Paquete ZIP (`arm64`) |
+| **🍎 macOS Intel (x64)** | [`ApuNova-2.0.0.dmg`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-2.0.0.dmg) · [`.zip`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-2.0.0-mac.zip) | Instalador DMG / Paquete ZIP (`x64`) |
+| **🐧 Linux (x64)** | [`ApuNova-2.0.0.AppImage`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/ApuNova-2.0.0.AppImage) | Ejecutable universal AppImage |
+| **🔐 Integridad** | [`SHA256SUMS`](https://github.com/RACM-IA-DataScience/ApuNova/releases/download/v2.0.0/SHA256SUMS) | Huellas SHA-256 de los 7 binarios |
 
 ### Requisitos del sistema
-- **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
+- **Sistema operativo:** Windows 10/11 (64 bits), macOS 12+ (Apple Silicon o Intel) o Linux x64 (Ubuntu/Debian/Fedora con FUSE).
 - **Memoria RAM:** 8 GB recomendados (mínimo 4 GB).
 - **Espacio en disco:** 600 MB libres.
 - **Conexión a internet:** Opcional (ApuNova opera 100% local; solo requiere internet para consultas en vivo del Cotizador, Banxico o funciones opcionales de IA).
@@ -83,7 +88,7 @@ Descarga los binarios oficiales desde **[GitHub Releases](https://github.com/RAC
 
 | Documento | Descripción |
 | :--- | :--- |
-| [Manual 01 — Instalación](docs/Manual_01_Instalacion_ApuNova.pdf) | Requisitos, instalación en Windows, verificación SHA-256 y puesta en marcha. |
+| [Manual 01 — Instalación](docs/Manual_01_Instalacion_ApuNova.pdf) | Requisitos, instalación en Windows/macOS/Linux, verificación SHA-256 y puesta en marcha. |
 | [Manual 02 — Licencias y Contrato](docs/Manual_02_Licencias_y_Contrato_ApuNova.pdf) | Ediciones comerciales (Evaluación 14 días, Profesional y Empresarial) y activación de claves `APUNOVA-...`. |
 | [Manual 03 — Manual Integral de Operación](docs/Manual_03_Manual_Integral_Operacion_ApuNova.pdf) | Guía completa paso a paso de todos los módulos de ApuNova v2.0. |
 | [Contrato de Licencia (EULA)](docs/ApuNova_Contrato_de_Licencia_EULA.pdf) | Condiciones de licenciamiento y propiedad intelectual del software. |
