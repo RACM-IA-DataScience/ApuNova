@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ApuNova v2.0 — Ingeniería de Costos, Presupuestos APU, Concursos RLOPSRM, OpenBIM & Revit 5D, ERP & Monte Carlo y Cotizador en Vivo" width="100%" />
+  <img src="assets/banner-v2.png" alt="ApuNova v2.0 — Ingeniería de Costos, Presupuestos APU, Concursos RLOPSRM, OpenBIM & Revit 5D, ERP & Monte Carlo y Cotizador en Vivo" width="100%" />
 </p>
 
 <div align="center">
